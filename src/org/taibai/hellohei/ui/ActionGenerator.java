@@ -20,9 +20,11 @@ public class ActionGenerator {
 
     private static final Map<Integer, String> resource = new HashMap<Integer, String>() {{
         put(1, Constant.ImageShow.guitarImage);
+        put(2, Constant.ImageShow.watermelonImage);
+        put(3, Constant.ImageShow.heixiuImage);
     }};
     private static final int MinIndex = 1;
-    private static final int MaxIndex = 1;
+    private static final int MaxIndex = 3;
     public static final int NoAction = 0;
 
     /**

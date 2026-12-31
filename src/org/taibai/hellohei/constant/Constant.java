@@ -27,6 +27,10 @@ public class Constant {
         public static final String iconImage = prefix + "icon.png";
         // 玩吉他
         public static final String guitarImage = prefix + "playing guitar.gif";
+        // 吃西瓜
+        public static final String watermelonImage = prefix + "eat-watermelon-txt.gif";
+        // 玩嘿咻
+        public static final String heixiuImage = prefix + "play heixiu.gif";
         // 心情增加
         public static final String emotionIncreasingImage = prefix + "smiling clouds.png";
 
