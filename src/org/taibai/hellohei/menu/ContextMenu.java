@@ -55,7 +55,7 @@ public class ContextMenu {
         double screenWidth = screenRectangle.getWidth();
         double screenHeight = screenRectangle.getHeight();
         double stageWidth = 138.0;
-        double stageHeight = 280.0;
+        double stageHeight = 82.0;
         // 如果弹出的右键菜单超出屏幕下边缘，就向上展开
         if(screenY + stageHeight > screenHeight) screenY -= stageHeight;
         // 如果弹出的右键菜单超出屏幕右边缘，就向左展开
